@@ -21,7 +21,7 @@ Labs started or finished but not yet written up. A lab moves to the index only w
 
 | Lab | Platform | Status |
 | --- | --- | --- |
-| OS Intro | TryHackMe | In progress, write-up pending |
+| OS Intro | TryHackMe | Completed Dec 11, 2026; write-up pending |
 
 ## Skills Covered So Far
 
