@@ -11,6 +11,7 @@ Hands-on lab write-ups documenting my path into IT and security operations. Each
 | [LAB-001](labs/LAB-001-client-server-basics/README.md) | Client-Server Basics | Networking and Web Communication | TryHackMe | Dec 10, 2026 |
 | [LAB-002](labs/LAB-002-virtualisation-basics/README.md) | Virtualisation Basics | Infrastructure and Virtualization | TryHackMe | Dec 10, 2026 |
 | [LAB-003](labs/LAB-003-cloud-computing-fundamentals/README.md) | Cloud Computing Fundamentals | Cloud Infrastructure and Resource Management | TryHackMe | Dec 10, 2026 |
+| [LAB-004](labs/LAB-004-encryption-and-digital-signatures/README.md) | Encryption and Digital Signatures | Cryptography | Local (macOS Terminal) | Dec 11, 2026 |
 
 ## Skills Covered So Far
 
@@ -26,6 +27,11 @@ Hands-on lab write-ups documenting my path into IT and security operations. Each
 **Cloud**
 - Navigating a cloud console and configuring instances
 - Comparing instance types and calculating running costs
+
+**Cryptography**
+- Signing files with RSA and SHA-256 and verifying signatures
+- Detecting tampering through failed verification
+- Encrypting and decrypting with RSA-OAEP
 
 ## How Each Write-Up Is Structured
 
