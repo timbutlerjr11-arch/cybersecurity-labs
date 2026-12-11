@@ -14,6 +14,7 @@ This repo holds TryHackMe labs only.
 | [LAB-002](labs/LAB-002-virtualisation-basics/README.md) | Virtualisation Basics | Infrastructure and Virtualization | TryHackMe | Dec 10, 2026 | Documented |
 | [LAB-003](labs/LAB-003-cloud-computing-fundamentals/README.md) | Cloud Computing Fundamentals | Cloud Infrastructure and Resource Management | TryHackMe | Dec 10, 2026 | Documented |
 | [LAB-005](labs/LAB-005-os-intro/README.md) | OS Intro v2 | Operating Systems and Linux Fundamentals | TryHackMe | Dec 11, 2026 | Documented |
+| [LAB-006](labs/LAB-006-windows-basics/README.md) | Windows Basics | Windows Fundamentals and Endpoint Security | TryHackMe | Dec 11, 2026 | Documented; room completion pending verification |
 
 Home lab builds and local labs are documented separately in [homelab](https://github.com/timbutlerjr11-arch/homelab). LAB-004 (Encryption and Digital Signatures) was a local lab and lives there.
 
@@ -44,6 +45,11 @@ Labs started or finished but not yet written up. A lab moves to the index only w
 - Reading system specifications from System Monitor
 - Terminal navigation with `cd`, `ls` and `cat`
 - Troubleshooting from shell error messages
+
+**Windows and endpoint security**
+- Identifying the active user in Task Manager
+- Inspecting scheduled tasks in Task Scheduler
+- Running a Microsoft Defender custom scan and reviewing threat history and quarantine
 
 ## Documentation Workflow
 
