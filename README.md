@@ -6,12 +6,22 @@ Hands-on lab write-ups documenting my path into IT and security operations. Each
 
 ## Lab Index
 
-| ID | Lab | Category | Platform | Date |
-| --- | --- | --- | --- | --- |
-| [LAB-001](labs/LAB-001-client-server-basics/README.md) | Client-Server Basics | Networking and Web Communication | TryHackMe | Dec 10, 2026 |
-| [LAB-002](labs/LAB-002-virtualisation-basics/README.md) | Virtualisation Basics | Infrastructure and Virtualization | TryHackMe | Dec 10, 2026 |
-| [LAB-003](labs/LAB-003-cloud-computing-fundamentals/README.md) | Cloud Computing Fundamentals | Cloud Infrastructure and Resource Management | TryHackMe | Dec 10, 2026 |
-| [LAB-004](labs/LAB-004-encryption-and-digital-signatures/README.md) | Encryption and Digital Signatures | Cryptography | Local (macOS Terminal) | Dec 11, 2026 |
+| ID | Lab | Category | Platform | Date | Status |
+| --- | --- | --- | --- | --- | --- |
+| [LAB-001](labs/LAB-001-client-server-basics/README.md) | Client-Server Basics | Networking and Web Communication | TryHackMe | Dec 10, 2026 | Documented |
+| [LAB-002](labs/LAB-002-virtualisation-basics/README.md) | Virtualisation Basics | Infrastructure and Virtualization | TryHackMe | Dec 10, 2026 | Documented |
+| [LAB-003](labs/LAB-003-cloud-computing-fundamentals/README.md) | Cloud Computing Fundamentals | Cloud Infrastructure and Resource Management | TryHackMe | Dec 10, 2026 | Documented |
+| [LAB-004](labs/LAB-004-encryption-and-digital-signatures/README.md) | Encryption and Digital Signatures | Cryptography | Local (macOS Terminal) | Dec 11, 2026 | Documented |
+
+Home lab builds are documented separately in [homelab](https://github.com/timbutlerjr11-arch/homelab).
+
+## In Progress
+
+Labs started or finished but not yet written up. A lab moves to the index only when its write-up is in this repo.
+
+| Lab | Platform | Status |
+| --- | --- | --- |
+| OS Intro | TryHackMe | In progress, write-up pending |
 
 ## Skills Covered So Far
 
@@ -33,19 +43,40 @@ Hands-on lab write-ups documenting my path into IT and security operations. Each
 - Detecting tampering through failed verification
 - Encrypting and decrypting with RSA-OAEP
 
-## How Each Write-Up Is Structured
+## Documentation Workflow
 
-1. Objective
-2. Tools and environment
-3. Practical activities
-4. Technical findings
-5. Key concepts
-6. Cybersecurity applications
-7. Skills demonstrated
-8. Reflection
-9. Evidence
+Every lab gets documented. The rule: a lab does not count as done until its write-up is in this repo.
 
-New labs start from [LAB-TEMPLATE.md](LAB-TEMPLATE.md).
+1. Start the lab and add it to **In Progress** above.
+2. Take notes and screenshots while working, not after.
+3. Copy [LAB-TEMPLATE.md](LAB-TEMPLATE.md) to `labs/LAB-0NN-short-name/README.md`. IDs run in order of completion.
+4. Fill in the required sections. Record only what was actually done and observed.
+5. Add sanitized screenshots to the lab's `evidence/` folder: no credentials, keys or personal data.
+6. Add a row to the **Lab Index**, update **Skills Covered So Far** and remove the lab from **In Progress**.
+
+## Write-Up Structure
+
+| Section | Required |
+| --- | --- |
+| Objective | Yes |
+| Tools and Environment | Yes |
+| Practical Activities | Optional |
+| Technical Findings | Yes |
+| Key Concepts | Yes |
+| Cybersecurity Applications | Optional |
+| Skills Demonstrated | Yes |
+| Reflection | Yes |
+| Evidence | Optional |
+
+## Repository Layout
+
+```
+labs/
+  LAB-0NN-short-name/
+    README.md      the write-up
+    evidence/      screenshots
+LAB-TEMPLATE.md    starting point for every new lab
+```
 
 ## About
 
