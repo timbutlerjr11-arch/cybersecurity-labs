@@ -6,11 +6,23 @@ Hands-on lab write-ups documenting my path into IT and security operations. Each
 
 ## Lab Index
 
+TryHackMe labs and local labs are tracked separately.
+
+### TryHackMe Labs
+
 | ID | Lab | Category | Platform | Date | Status |
 | --- | --- | --- | --- | --- | --- |
 | [LAB-001](labs/LAB-001-client-server-basics/README.md) | Client-Server Basics | Networking and Web Communication | TryHackMe | Dec 10, 2026 | Documented |
 | [LAB-002](labs/LAB-002-virtualisation-basics/README.md) | Virtualisation Basics | Infrastructure and Virtualization | TryHackMe | Dec 10, 2026 | Documented |
 | [LAB-003](labs/LAB-003-cloud-computing-fundamentals/README.md) | Cloud Computing Fundamentals | Cloud Infrastructure and Resource Management | TryHackMe | Dec 10, 2026 | Documented |
+| [LAB-005](labs/LAB-005-os-intro/README.md) | OS Intro v2 | Operating Systems and Linux Fundamentals | TryHackMe | Dec 11, 2026 | Documented |
+
+### Local Labs
+
+Labs run on my own machine, outside a guided platform.
+
+| ID | Lab | Category | Platform | Date | Status |
+| --- | --- | --- | --- | --- | --- |
 | [LAB-004](labs/LAB-004-encryption-and-digital-signatures/README.md) | Encryption and Digital Signatures | Cryptography | Local (macOS Terminal) | Dec 11, 2026 | Documented |
 
 Home lab builds are documented separately in [homelab](https://github.com/timbutlerjr11-arch/homelab).
@@ -21,7 +33,7 @@ Labs started or finished but not yet written up. A lab moves to the index only w
 
 | Lab | Platform | Status |
 | --- | --- | --- |
-| OS Intro | TryHackMe | Completed Dec 11, 2026; write-up pending |
+| None right now | | |
 
 ## Skills Covered So Far
 
@@ -37,6 +49,11 @@ Labs started or finished but not yet written up. A lab moves to the index only w
 **Cloud**
 - Navigating a cloud console and configuring instances
 - Comparing instance types and calculating running costs
+
+**Operating systems and Linux**
+- Reading system specifications from System Monitor
+- Terminal navigation with `cd`, `ls` and `cat`
+- Troubleshooting from shell error messages
 
 **Cryptography**
 - Signing files with RSA and SHA-256 and verifying signatures
